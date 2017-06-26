@@ -13,4 +13,4 @@ Note it contains 3 others objects and one list.
 
   * **responseEntity:** This object is used to set the responses of each action on our API. Success, Expired Session, Database Import Error, etc are examples of returnMsg. Each return message has a specifc returnId.
 
-  * **actionEntityLst:** This is an list of ActionEntity objects. ActionEntity objects is barely used. It is used to carry strings of objects in case it is not implemented on payload yet.
+  * **actionEntityLst:** This is an list of ActionEntity objects. It is used to request specific process to be executed by API scheduler.
