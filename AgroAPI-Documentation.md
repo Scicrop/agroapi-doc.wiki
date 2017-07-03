@@ -30,7 +30,7 @@ At the field Header name you should select Authorization. On the right field, He
 
 Click on Raw Payload and paste the following code on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
-{"authEntity":{"userEntity":{"email":"**your@email.com**","api_id":"**contactSciCropInOrderToGetYourAPIId**"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}
+`{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}`
 
 ![payload](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-20.png)
 
