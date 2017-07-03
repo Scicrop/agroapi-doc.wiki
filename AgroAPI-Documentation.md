@@ -22,29 +22,37 @@ First of all, download and install Advanced REST Client, a Google Chrome Extensi
 
 ![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-21-50.png)
 
-Launch the app, select the method **Post** and then select **Headers form**, as shown below:
+Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop 
 
-At the field **Header name** you should select **Authorization**. On the right field, **Header value**, you have to click on the pencil icon and the app will prompt you to enter your email and password. Enter the email you registered on SciCrop API and then hit the button select, as below.
+Select the method **Post** and then select **Headers form**, as shown below:
 
-![select](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-31-53.png)
+[image 2]
+
+At the field **Header name**, start typing **Authorization**, it'll auto complete the form:
+
+[image 3]
+
+On the field, **Header value**, click on the pencil icon and the app will prompt you to enter your email and password:
+
+[image 4]
+
+Enter the email you registered on SciCrop API and then hit the button select, as below:
+
+[image 5]
 
 Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
 `{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}`
 
-![payload](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-20.png)
+[image 6]
 
 After that, click on **data form** and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
 
-![urlencoded](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-25.png)
-
-On the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop
-
-![request url](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-55.png)
+[image 7]
 
 Then, hit the button send and you are supposed to get the response 200 ok as shown below:
 
-![response ok](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-47-41.png)
+[image 8]
 
 Scroll down until you find the StationLst. There you will find the info regarding all available stations, as shown below:
 
