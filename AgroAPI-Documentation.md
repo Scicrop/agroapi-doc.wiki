@@ -14,3 +14,9 @@ Note it contains 3 others objects and one list.
   * **responseEntity:** This object is used to set the responses of each action on our API. Success, Expired Session, Database Import Error, etc are examples of returnMsg. Each return message has a specifc returnId.
 
   * **actionEntityLst:** This is an list of ActionEntity objects. It is used to request specific process to be executed by API scheduler.
+
+
+In order to access SciCrop API we will show an example:
+
+First of all, download the Advanced REST Client, a Google Chrome Extension.
+
