@@ -22,7 +22,7 @@ First of all, download and install Advanced REST Client, a Google Chrome Extensi
 
 ![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-21-50.png)
 
-Launch the app, select the option posted and then select **Headers form**, as shown below:
+Launch the app, select the method **Post** and then select **Headers form**, as shown below:
 
 At the field **Header name** you should select **Authorization**. On the right field, **Header value**, you have to click on the pencil icon and the app will prompt you to enter your email and password. Enter the email you registered on SciCrop API and then hit the button select, as below.
 
