@@ -2,7 +2,7 @@ In order to get the full experience of all resources from **AgroAPI**, a **SciCr
 
 Here you can find an object example:
 
-  * {"authEntity":{},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{"id":-1,"epochTime":1498487542148,"returnId":0,"returnMsg":"Success."}}
+`{"authEntity":{},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{"id":-1,"epochTime":1498487542148,"returnId":0,"returnMsg":"Success."}}`
 
 
 Note that it contains 3 others objects and one list.
