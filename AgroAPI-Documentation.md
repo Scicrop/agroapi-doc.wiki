@@ -11,7 +11,7 @@ Note it contains 3 others objects and one list.
 
   * **payloadEntity:** This object contains only lists of objects like farmEntityLst, cropEntityLst, personEntityLst, etc. It is used to transfer information in and information out of our API.
 
-  * **responseEntity:** This object is used to set the responses of each action on our API. Success, Expired Session, Database Import Error, etc are examples of returnMsg. Each return message has a specifc returnId.
+  * **responseEntity:** This object is used to set the responses of each action on our API. Success, Expired Session, Database Import Error, etc are examples of returnMsg. Each return message has a specific returnId.
 
   * **actionEntityLst:** This is an list of ActionEntity objects. It is used to request specific process to be executed by API scheduler.
 
@@ -22,20 +22,19 @@ First of all, download and install the Advanced REST Client, a Google Chrome Ext
 
 ![Advanced Rest API](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-21-50.png)
 
-Launch the app, and select the option posted and then select Headers form, as showed below:
-
+Launch the app, and select the option posted and then select Headers form, as shown below:
 
 At the field Header name you should select Authorization. On the right field, Header value you have to click on the pencil and the app will prompt you to enter your email and password. Enter the email you registered on SciCrop API and then hit the button select, as below.
 
 ![select](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-31-53.png)
 
-Click on Raw Payload and paste the following code on the blanck box. Please note you should replace **your@email.com** by your login email. Also, you should contact Scicrop through **info@scicrop.com** to request your API Id
+Click on Raw Payload and paste the following code on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
 {"authEntity":{"userEntity":{"email":"**your@email.com**","api_id":"**contactSciCropInOrderToGetYourAPIId**"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}
 
 ![payload](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-20.png)
 
-After it, click on Data form and hit the button USE X-WWW-FORM-URLENCODED as shown below:
+After it, click on data form and hit the button USE X-WWW-FORM-URLENCODED as shown below:
 
 ![urlencoded](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-25.png)
 
@@ -47,6 +46,6 @@ Then, hit the button send and you are supposed to get the response 200 ok as sho
 
 ![response ok](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-47-41.png)
 
-Scrool down until you find the StationLst. There you will find the info regarding all available station, as shown below
+Scroll down until you find the StationLst. There you will find the info regarding all available station, as shown below
 
 ![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-47-49.png) 
