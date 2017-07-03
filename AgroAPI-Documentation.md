@@ -1,4 +1,4 @@
-In order to get the full experience of all resources from **AgroAPI**, a **SciCrop Product**, you need to know how our descriptive data modeling works. All of our systems is based on a main object called: **SciCropEntity**.
+In order to get the full experience of all resources from **AgroAPI**, a **SciCrop Product**, you need to know how our descriptive data modeling works. All of our systems are based on a main object called: **SciCropEntity**.
 
 Here you can find an object example:
 
