@@ -20,4 +20,5 @@ In order to access SciCrop API we will show an example:
 
 First of all, download the Advanced REST Client, a Google Chrome Extension.
 
-https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-09-29.png
+![Print](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-09-29.png)
+
