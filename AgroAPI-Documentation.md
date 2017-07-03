@@ -26,33 +26,33 @@ Launch the app, and at the top of the page, you will have to update the **Reques
 
 Select the method **Post** and then select **Headers form**, as shown below:
 
-[image 2]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/2.png)
 
 At the field **Header name**, start typing **Authorization**, it'll auto complete the form:
 
-[image 3]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/3.png)
 
 On the field, **Header value**, click on the pencil icon and the app will prompt you to enter your email and password:
 
-[image 4]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/4.png)
 
 Enter the email you registered on SciCrop API and then hit the button select, as below:
 
-[image 5]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/5.png)
 
 Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
 `{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}`
 
-[image 6]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/6.png)
 
 After that, click on **data form** and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
 
-[image 7]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/7.png)
 
 Then, hit the button send and you are supposed to get the response 200 ok as shown below:
 
-[image 8]
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/8.png)
 
 Scroll down until you find the StationLst. There you will find the info regarding all available stations, as shown below:
 
