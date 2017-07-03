@@ -22,23 +22,23 @@ First of all, download and install Advanced REST Client, a Google Chrome Extensi
 
 ![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-21-50.png)
 
-Launch the app, select the option posted and then select Headers form, as shown below:
+Launch the app, select the option posted and then select **Headers form**, as shown below:
 
-At the field Header name you should select Authorization. On the right field, Header value you have to click on the pencil and the app will prompt you to enter your email and password. Enter the email you registered on SciCrop API and then hit the button select, as below.
+At the field **Header name** you should select **Authorization**. On the right field, **Header value**, you have to click on the pencil icon and the app will prompt you to enter your email and password. Enter the email you registered on SciCrop API and then hit the button select, as below.
 
 ![select](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-31-53.png)
 
-Click on Raw Payload and paste the following code on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
+Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
 `{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}`
 
 ![payload](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-20.png)
 
-After that, click on data form and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
+After that, click on **data form** and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
 
 ![urlencoded](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-25.png)
 
-On the top of the page, you will have to update the Request URL. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop
+On the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop
 
 ![request url](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-46-55.png)
 
