@@ -20,7 +20,7 @@ In order to access SciCrop API we will show an example:
 
 First of all, download and install Advanced REST Client, a Google Chrome Extension.
 
-![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-21-50.png)
+![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/1.png)
 
 Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop 
 
@@ -56,4 +56,4 @@ Then, hit the button send and you are supposed to get the response 200 ok as sho
 
 Scroll down until you find the StationLst. There you will find the info regarding all available stations, as shown below:
 
-![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/Screenshot%20from%202017-07-03%2016-47-49.png) 
+![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/9.png) 
