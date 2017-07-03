@@ -1,4 +1,4 @@
-In order to get the full experience of all resources from **AgroAPI**, a **SciCrop Product**, you need to know how our descriptive data modeling works. All of our systems is based on a main object called: **SciCropEntity**.
+![](scicrop-engine/java-land/scicrop-engine-utm/dist/docs/Screenshot from 2017-07-03 16-09-29.png)In order to get the full experience of all resources from **AgroAPI**, a **SciCrop Product**, you need to know how our descriptive data modeling works. All of our systems is based on a main object called: **SciCropEntity**.
 
 Here you can find an object example:
 
