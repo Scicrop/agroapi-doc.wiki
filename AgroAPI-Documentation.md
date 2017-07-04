@@ -72,25 +72,25 @@ Note that the JSON response of the GET call, shows a **restLst** array, with the
 
 First of all, download and install [Advanced REST Client](https://advancedrestclient.com/), a Google Chrome Extension.
 
-![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/1.png)
+![Advanced Rest Client](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/1.png)
 
 Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/scicrop 
 
 Select the method **Post** and then select **Headers form**, as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/2.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/2.png)
 
 At the field **Header name**, start typing **Authorization**, it'll auto complete the form:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/3.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/3.png)
 
 On the field, **Header value**, click on the pencil icon and the app will prompt you to enter your email and password:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/4.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/4.png)
 
 Enter the email you registered on SciCrop API and then hit the button select, as below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/5.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/5.png)
 
 Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
@@ -98,19 +98,19 @@ Click on **Raw Payload** and paste the code below on the blank box. Please note 
 {"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}
 ```
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/6.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/6.png)
 
 After that, click on **data form** and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/7.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/7.png)
 
 Then, hit the button send and you are supposed to get the response 200 ok as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/8.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/8.png)
 
 Scroll down until you find the StationLst. There you will find the info regarding all available stations, as shown below:
 
-![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/9.png) 
+![stations available](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/9.png) 
 
 
 
@@ -121,19 +121,19 @@ Launch the app, and at the top of the page, you will have to update the **Reques
 
 Select the method **Post** and then select **Headers form**, as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/10.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/10.png)
 
 At the field **Header name**, start typing **Authorization**, it'll auto complete the form:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/11.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/11.png)
 
 On the field, **Header value**, click on the pencil icon and the app will prompt you to enter your email and password:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/12.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/12.png)
 
 Enter the email you registered on SciCrop API and then hit the button select, as below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/13.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/13.png)
 
 Click on **Raw Payload** and paste the code with the Weather Forecast data on the blank box. Your code should have the following information Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
@@ -169,16 +169,16 @@ Please make
 ```
 
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/14.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/14.png)
 
 After that, click on **data form** and hit the button `USE X-WWW-FORM-URLENCODED` as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/15.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/15.png)
 
 Then, hit the button send and you are supposed to get the response 200 ok as shown below:
 
-![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/8.png)
+![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/8.png)
 
 Scroll down until you find the sciCropWeatherForecastEntityLst. It is the data you just inserted on AgroApi as you can see below:
 
-![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/16.png) 
+![stations available](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/16.png) 
