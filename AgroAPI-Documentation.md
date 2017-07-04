@@ -2,8 +2,10 @@ In order to get the full experience of all resources from **AgroAPI**, a **SciCr
 
 Here you can find an object example:
 
-`{"authEntity":{},"payloadEntity":{},"actionEntityLst":[],"responseEntity":
- {"id":-1,"epochTime":1498487542148,"returnId":0,"returnMsg":"Success."}}`
+```
+{"authEntity":{},"payloadEntity":{},"actionEntityLst":[],"responseEntity":
+ {"id":-1,"epochTime":1498487542148,"returnId":0,"returnMsg":"Success."}}
+```
 
 
 Note that it contains 3 other objects and one list.
@@ -20,7 +22,9 @@ In order to access SciCrop API we will show some examples:
 
 First, we will demonstrate a GET call in our API, through a command line interface, using **curl**. For that, as a normal user type the following:
 
-`$ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my`
+```sh
+$ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my
+```
 
 The result must be something like this:
 
