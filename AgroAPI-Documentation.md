@@ -160,7 +160,7 @@ Please make
             "minTemp": 10,
             "millimeterRain": 10,
             "percentRain": 10,
-            "weatherDescription": 'Sol entre nuvens'
+            "weatherDescription": 'sun.with.clouds'
         }]
     },
     "actionEntityLst": [],
@@ -168,36 +168,6 @@ Please make
 }
 ```
 
-
-
-
-```json
-{
-    "authEntity": {
-        "userEntity": {
-            "email": "MYEMAIL",
-            "api_id": "MYAPIID"
-        }
-    },
-    "payloadEntity": {
-        "sciCropWeatherForecastEntityLst": [{
-            "city": {},
-            "loc": {
-                "decimalLatLoc": -20.73139,
-                "decimalLongLoc": -48.05778
-            },
-            "forecastDate": "2017-07-28",
-            "maxTemp": 30,
-            "minTemp": 10,
-            "millimeterRain": 10,
-            "percentRain": 10,
-            "weatherDescription": 'Sol entre nuvens'
-        }]
-    },
-    "actionEntityLst": [],
-    "responseEntity": {}
-}
-```
 
 ![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/14.png)
 
