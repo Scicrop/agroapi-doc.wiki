@@ -111,3 +111,24 @@ Then, hit the button send and you are supposed to get the response 200 ok as sho
 Scroll down until you find the StationLst. There you will find the info regarding all available stations, as shown below:
 
 ![stations available](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/9.png) 
+
+
+
+
+In order to submit the weather forecast data into AgroApi you should already have been installed [Advanced REST Client](https://advancedrestclient.com/), a Google Chrome Extension.
+
+Open 
+
+
+```json
+{"authEntity":{"userEntity":{"email":"jd.comment@gmail.com","api_id":"DCF5CB6C666041CA2C546C0FB9841F77FEB139A768EA48B5602D14836979E2F8A8B47BDE6804E4627C4DFD18FD24D5C9C1C367AC9DB59FAF5FB15514232BD474"}},"payloadEntity":{"sciCropWeatherForecastEntityLst":[{"city":{"cityId":8822},"loc":{},"forecastDate":"2017-07-28","maxTemp":30,"minTemp":10,"millimeterRain":10,"percentRain":10,"weatherDescription":'Sol entre nuvens'}]},"actionEntityLst":[],"responseEntity":{}}
+```
+
+
+
+
+```json
+{"authEntity":{"userEntity":{"email":"jd.comment@gmail.com","api_id":"DCF5CB6C666041CA2C546C0FB9841F77FEB139A768EA48B5602D14836979E2F8A8B47BDE6804E4627C4DFD18FD24D5C9C1C367AC9DB59FAF5FB15514232BD474"}},"payloadEntity":{"sciCropWeatherForecastEntityLst":[{"city":{},"loc":{"decimalLatLoc":-20.73139,"decimalLongLoc":-48.05778},"forecastDate":"2017-07-28","maxTemp":30,"minTemp":10,"millimeterRain":10,"percentRain":10,"weatherDescription":'Sol entre nuvens'}]},"actionEntityLst":[],"responseEntity":{}}
+```
+
+
