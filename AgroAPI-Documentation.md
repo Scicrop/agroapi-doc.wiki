@@ -119,6 +119,25 @@ In order to submit the weather forecast data into AgroApi you should already hav
 
 Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/addSciCropWheatherForecast
 
+Select the method **Post** and then select **Headers form**, as shown below:
+
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/10.png)
+
+At the field **Header name**, start typing **Authorization**, it'll auto complete the form:
+
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/11.png)
+
+On the field, **Header value**, click on the pencil icon and the app will prompt you to enter your email and password:
+
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/12.png)
+
+Enter the email you registered on SciCrop API and then hit the button select, as below:
+
+![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/13.png)
+
+Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
+
+
 ```json
 {"authEntity":{"userEntity":{"email":"jd.comment@gmail.com","api_id":"DCF5CB6C666041CA2C546C0FB9841F77FEB139A768EA48B5602D14836979E2F8A8B47BDE6804E4627C4DFD18FD24D5C9C1C367AC9DB59FAF5FB15514232BD474"}},"payloadEntity":{"sciCropWeatherForecastEntityLst":[{"city":{"cityId":8822},"loc":{},"forecastDate":"2017-07-28","maxTemp":30,"minTemp":10,"millimeterRain":10,"percentRain":10,"weatherDescription":'Sol entre nuvens'}]},"actionEntityLst":[],"responseEntity":{}}
 ```
