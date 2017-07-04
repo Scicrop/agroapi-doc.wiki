@@ -52,9 +52,9 @@ The result must be something like this:
 }
 ```
 
-Note that the JSON response of the GET call, shows a ** restLst ** array, with the rest services available to you. Then we can go to our second example, a POST call, passing a payload.
+Note that the JSON response of the GET call, shows a **restLst** array, with the rest services available to you. Then we can go to our second example, a POST call, passing a payload.
 
-First of all, download and install Advanced REST Client, a Google Chrome Extension.
+First of all, download and install [Advanced REST Client](https://advancedrestclient.com/), a Google Chrome Extension.
 
 ![Advanced Rest Client](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/1.png)
 
