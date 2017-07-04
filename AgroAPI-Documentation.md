@@ -39,7 +39,7 @@ After installing Chocolatey package manager, use it to install Curl:
 With Curl up and running you're now ready to demonstrate a GET call. As a normal user type the following:
 
 ```sh
-$ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my
+$ curl -k --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my
 ```
 
 The result must be something like this:
