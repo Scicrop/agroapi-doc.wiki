@@ -16,7 +16,11 @@ Note that it contains 3 other objects and one list.
 
   * **actionEntityLst:** This is a list of ActionEntity objects. It is used to request a specific process execution by the API scheduler.
 
-In order to access SciCrop API we will show an example:
+In order to access SciCrop API we will show some examples:
+
+First, we will demonstrate a GET call using *curl*.
+
+`curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my`
 
 First of all, download and install Advanced REST Client, a Google Chrome Extension.
 
