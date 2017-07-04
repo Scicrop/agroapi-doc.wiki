@@ -22,11 +22,11 @@ In order to access SciCrop API we will show some examples:
 
 First, we will demonstrate a GET call in our API, through a command line interface, using **curl**.
 
-**How to install Curl under Debian or Ubuntu Linux distros:**
+* **How to install Curl under Debian or Ubuntu Linux distros:**
 
 In a terminal window, issue the following command: `sudo apt-get install curl`
 
-**How to install Curl under Windows:**
+* **How to install Curl under Windows:**
 
 Install [Chocolatey Package Manager](https://chocolatey.org/). In a administrative command line window, issue the following command:
 
@@ -36,7 +36,7 @@ After installing Chocolatey package manager, use it to install Curl:
 
 `choco install curl`
 
-With Curl up and running you're now ready to test the API. As a normal user type the following:
+With Curl up and running you're now ready to demonstrate a GET call. As a normal user type the following:
 
 ```sh
 $ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my
