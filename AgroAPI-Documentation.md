@@ -18,9 +18,34 @@ Note that it contains 3 other objects and one list.
 
 In order to access SciCrop API we will show some examples:
 
-First, we will demonstrate a GET call using *curl*.
+First, we will demonstrate a GET call in our API, through a command line interface, using **curl**. For that, as a normal user type the following:
 
-`curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my`
+`$ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-web/api/v1/status/my`
+
+The result must be something like this:
+
+`{
+  "authEntity": {},
+  "payloadEntity": {
+    "restLst": [
+      {
+        "restName": "/station/scicrop",
+        "restDesc": "Get SciCrop station data and send through API"
+      },
+      {
+        "restName": "/status/my",
+        "restDesc": "Available rests for a given account"
+      }
+    ]
+  },
+  "actionEntityLst": [],
+  "responseEntity": {
+    "epochTime": 1499138600682,
+    "returnId": 0,
+    "returnMsg": "Success."
+  }
+}`
+
 
 First of all, download and install Advanced REST Client, a Google Chrome Extension.
 
