@@ -28,7 +28,7 @@ $ curl --user YOUREMAIL:YOURPASSWORD https://engine.scicrop.com/scicrop-engine-w
 
 The result must be something like this:
 
-```
+```json
 {
   "authEntity": {},
   "payloadEntity": {
@@ -78,7 +78,9 @@ Enter the email you registered on SciCrop API and then hit the button select, as
 
 Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
 
-`{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}`
+```json
+{"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}
+```
 
 ![](https://github.com/Scicrop/scicrop-engine/blob/master/java-land/scicrop-engine-utm/dist/docs/6.png)
 
