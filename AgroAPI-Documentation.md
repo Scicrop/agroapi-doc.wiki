@@ -24,7 +24,7 @@ First, we will demonstrate a GET call in our API, through a command line interfa
 
 The result must be something like this:
 
-`{
+```{
   "authEntity": {},
   "payloadEntity": {
     "restLst": [
@@ -44,8 +44,9 @@ The result must be something like this:
     "returnId": 0,
     "returnMsg": "Success."
   }
-}`
+}```
 
+Note that the JSON response of the GET call, shows a ** restLst ** array, with the rest services available to you. Then we can go to our second example, a POST call, passing a payload.
 
 First of all, download and install Advanced REST Client, a Google Chrome Extension.
 
