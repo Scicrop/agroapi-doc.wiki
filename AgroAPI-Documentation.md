@@ -92,7 +92,9 @@ Enter the email you registered on SciCrop API and then hit the button select, as
 
 ![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/5.png)
 
-Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
+Click on **Raw Payload** and paste the code below on the blank box. Please note that you should replace **your@email.com** by your login email. Also, Also, you should insert your **API ID**.
+
+
 
 ```json
 {"authEntity":{"userEntity":{"email":"your@email.com","api_id":"contactSciCropInOrderToGetYourAPIId"}},"payloadEntity":{},"actionEntityLst":[],"responseEntity":{}}
@@ -135,9 +137,9 @@ Enter the email you registered on SciCrop API and then hit the button select, as
 
 ![](https://github.com/Scicrop/agroapi-doc/blob/master/dist/docs/13.png)
 
-Click on **Raw Payload** and paste the code with the Weather Forecast data on the blank box. Your code should have the following information Please note that you should replace **your@email.com** by your login email. Also, you should contact SciCrop through **info@scicrop.com** to request your API ID
+Click on **Raw Payload** and paste the code with the Weather Forecast data on the blank box. Your code should have the following information Please note that you should replace **your@email.com** by your login email. Also, you should insert your **API ID**.
 
-Please make
+Please make sure you insert all the info to be inserted in our database on **PayloadEntity**. You can find an example below:
 
 
 
