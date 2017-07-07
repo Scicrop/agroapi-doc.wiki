@@ -119,7 +119,7 @@ Scroll down until you find the StationLst. There you will find the info regardin
 
 In order to submit the weather forecast data into AgroApi you should already have been installed [Advanced REST Client](https://advancedrestclient.com/), a Google Chrome Extension as we explained previously.
 
-Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/addSciCropWheatherForecast
+Launch the app, and at the top of the page, you will have to update the **Request URL**. Please insert the following URL: https://engine.scicrop.com/scicrop-engine-web/api/v1/station/addSciCropWeatherForecast
 
 Select the method **Post** and then select **Headers form**, as shown below:
 
