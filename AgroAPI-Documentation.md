@@ -1,4 +1,4 @@
-In order to get the full experience of all resources from **AgroAPI**, a **SciCrop® Product**, you need to know how our descriptive data modeling works. All of our systems are based on a main object called: **SciCropEntity**. For further information, talk with us at: https://join.slack.com/t/agroapi/shared_invite/MjE1Njg3ODI3NjM1LTE1MDA2MDgzMzYtN2ViYzJhZjgwZA
+In order to get the full experience of all resources from **AgroAPI**, a **SciCrop® Product**, you need to know how our descriptive data modeling works. All of our systems are based on a main object called: **SciCropEntity**. For further information, talk with us join our slack channels: https://join.slack.com/t/agroapi/shared_invite/MjE1Njg3ODI3NjM1LTE1MDA2MDgzMzYtN2ViYzJhZjgwZA
 
 Here you can find an object example:
 
