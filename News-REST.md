@@ -1,4 +1,4 @@
-1. The News REST offers lists of agricultural news published over the web and Twitter. These news are grouped in two sets:
+1. The News REST,  [[once authorized by a JWT token|internal-ref]], offers lists of agricultural news published over the web and Twitter. These news are grouped in two sets:
     * Weather/Climate Agricultural News (news/byClimate)
     * Agricultural News by Crop (news/byCropType/{cropTypeId})
 2. For both sets, the result will be inside a SciCropEntity object: `payloadEntity.newsEntityLst[].newsEntity`
