@@ -37,6 +37,8 @@
 
 3. After get a **200 HTTP** status, check the if `responseEntity.returnId` is equal zero, it will confirm a valid response. Then get the content of `authEntity.jwtToken`, it will be necessary for your next API calls.
 
+4. Each token will receive an expiration time based on the REST/Service consumed.
+
 ## API calls with JWT token:
 
 1. In order to test if your authorization token is working, make a **GET** request to this url https://engine.scicrop.com/scicrop-engine-web/api/v1/status/token
