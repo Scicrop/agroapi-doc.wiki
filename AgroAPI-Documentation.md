@@ -1,4 +1,6 @@
-In order to get the full experience of all resources from **AgroAPI**, a **SciCrop® Product**, you need to know how our descriptive data modeling works. All of our systems are based on a main object called: **SciCropEntity**. For further information, join us at our slack channels: https://join.slack.com/t/agroapi/shared_invite/MjE1Njg3ODI3NjM1LTE1MDA2MDgzMzYtN2ViYzJhZjgwZA
+## SciCropEntity Object:
+
+In order to get the full experience of all resources from **AgroAPI**, a **SciCrop® Product**, you need to know how our descriptive data modeling works. All of our systems are based on a main object called: **SciCropEntity**. 
 
 Here you can find an object example:
 
@@ -17,6 +19,11 @@ Note that it contains 3 other objects and one list.
   * **responseEntity:** This object is used to set the responses of each action on our API. Success, Expired Session, Database Import Error, etc are examples of returnMsg. Each return message has a specific returnId.
 
   * **actionEntityLst:** This is a list of ActionEntity objects. It is used to request a specific process execution by the API scheduler.
+
+## Online Support:
+For further information, join us at our slack channels: https://join.slack.com/t/agroapi/shared_invite/MjE1Njg3ODI3NjM1LTE1MDA2MDgzMzYtN2ViYzJhZjgwZA
+
+## Basic Tests:
 
 In order to access SciCrop API we will show some examples:
 
