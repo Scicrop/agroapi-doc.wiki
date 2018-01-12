@@ -1,7 +1,10 @@
 1. The News REST,  [[once authorized by a JWT token|Basic-JWT-Authentication]], offers lists of agricultural news published over the web and Twitter. These news are grouped in two sets:
-    * Weather/Climate Agricultural News (news/byClimate)
-    * Agricultural News by Crop (news/byCropType/{cropTypeId})
+
+    * Weather/Climate Agricultural News (**news/byClimate**)
+    * Agricultural News by Crop (**news/byCropType/{cropTypeId}**)
+
 2. For both sets, the result will be inside a SciCropEntity object: `payloadEntity.newsEntityLst[].newsEntity`
+
     * Example of a Web and Twitter news inside a newsEntity[] object: 
 ```js
 [
@@ -25,6 +28,9 @@
 	}
 ]
 ```
+
+3. The property `newsEntity.source` means 1 = Web | 2 = Twitter
+4. The property `newsEntity.relevancyIndex` indicates the level of importance of the news: 5 most relevant, 1 less relevant
 
 https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byClimate
 https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId}
