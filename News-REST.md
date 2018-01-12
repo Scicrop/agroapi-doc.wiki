@@ -118,7 +118,6 @@
 	},
 	"actionEntityLst": [],
 	"responseEntity": {
-		"id": -1,
 		"epochTime": 1515773965148,
 		"returnId": 0,
 		"returnMsg": "Success."
