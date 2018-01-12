@@ -18,7 +18,6 @@
 			"timeC": null,
 			"timeU": null,
 			"api_id": null,
-			"tipo": -1,
 			"terms": null,
 			"status": -1,
 			"lang": null
@@ -32,7 +31,6 @@
 	"payloadEntity": null,
 	"actionEntityLst": null,
 	"responseEntity": {
-		"id": -1,
 		"epochTime": 1515762057201,
 		"returnId": 0,
 		"returnMsg": "Success."
