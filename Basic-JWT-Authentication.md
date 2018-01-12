@@ -1,6 +1,6 @@
 ## JWT Token generation:
 
-1. Make a POST request to https://engine.scicrop.com/scicrop-engine-web/api/v1/userauth/token
+1. Make a **POST** request to https://engine.scicrop.com/scicrop-engine-web/api/v1/userauth/token
     * This request must contain an `Authorization header`, and its value must be `Basic <base64 encoded user:password>`
     * This request must contain an application/json raw body with the following SciCropEntity object: `{"authEntity":{"userEntity":{"email":"YOURAPIREGISTEREDEMAIL"}}}`
 
@@ -36,7 +36,7 @@
 
 ## API calls with JWT token:
 
-1. In order to test if your authorization token is working, make a GET request to this url https://engine.scicrop.com//scicrop-engine-web/api/v1/status/token
+1. In order to test if your authorization token is working, make a **GET** request to this url https://engine.scicrop.com//scicrop-engine-web/api/v1/status/token
     * Add to your request an `Authorization method` with value `Bearer YOURJWTTOKEN`
 
 2. The result, in case of a **200 HTTP** status and a `responseEntity.returnId` equals zero, will be a SciCropEntity object like that:
