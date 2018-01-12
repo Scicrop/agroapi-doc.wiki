@@ -42,7 +42,7 @@
 
 ### How to get cropTypeIds:
 
-1. To get access to cropTypeIds make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll
+1. To get access to **cropTypeIds** make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll
 
 2. In case of a **200 HTTP** status and a `responseEntity.returnId` equals zero the result will be like this:
 
@@ -124,3 +124,5 @@
 	}
 }
 ``` 
+
+3. The **cropTypeId** can be acessed by `payloadEntity.cropEntityLst[].cropEntity.cropTypeId`
