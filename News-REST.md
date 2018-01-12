@@ -38,11 +38,11 @@
 
 1. For Weather/Climate Agricultural News make a **GET** request (with a `content-type Header` with value `application/json`) in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byClimate
 
-2. For Agricultural News by Crop make a **GET** request in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId} .  
+2. For Agricultural News by Crop make a **GET** request (with a `content-type Header` with value `application/json`) in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId} .  
 
 ### How to get cropTypeIds:
 
-1. To get access to **cropTypeIds** make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll also [[authorized by a JWT token|Basic-JWT-Authentication]]
+1. To get access to **cropTypeIds** make a **GET** call (with a `content-type Header` with value `application/json`) in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll also [[authorized by a JWT token|Basic-JWT-Authentication]]
 
 2. In case of a **200 HTTP** status and a `responseEntity.returnId` equals zero the result will be like this:
 
