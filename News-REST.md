@@ -38,4 +38,8 @@
 
 1. For Weather/Climate Agricultural News make a **GET** request in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byClimate
 
-2. For Agricultural News by Crop make a **GET** request in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId} . However you will need to know the cropTypeId, in order to get news of a specific crop. To get access to cropTypeIds make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll
+2. For Agricultural News by Crop make a **GET** request in https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId} .  
+
+### How to get cropTypeIds:
+
+1. To get access to cropTypeIds make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll
