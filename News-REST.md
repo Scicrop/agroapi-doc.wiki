@@ -12,7 +12,9 @@
 	"source": 1,
 	"relevancyIndex": 4,
 	"messageTs": 1510142738000
-}```
+}
+```
+
     * Example of a Twitter news inside a newsEntity object: ```js
 {
 	"id": 1581,
