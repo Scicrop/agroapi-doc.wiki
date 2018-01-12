@@ -2,7 +2,8 @@
     * Weather/Climate Agricultural News (news/byClimate)
     * Agricultural News by Crop (news/byCropType/{cropTypeId})
 2. For both sets, the result will be inside a SciCropEntity object: `payloadEntity.newsEntityLst[].newsEntity`
-    * Example of a Web news inside a newsEntity object: ```js
+    * Example of a Web news inside a newsEntity object: 
+```js
 {
 	"id": 1596,
 	"refId": 585750,
