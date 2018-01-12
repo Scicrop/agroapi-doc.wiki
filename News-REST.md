@@ -2,8 +2,7 @@
     * Weather/Climate Agricultural News (news/byClimate)
     * Agricultural News by Crop (news/byCropType/{cropTypeId})
 2. For both sets, the result will be inside a SciCropEntity object: `payloadEntity.newsEntityLst[].newsEntity`
-    * Example of a Web news inside a newsEntity object:
-    * ```js
+    * Example of a Web news inside a newsEntity object: ```js
 {
 	"id": 1596,
 	"refId": 585750,
@@ -12,10 +11,8 @@
 	"source": 1,
 	"relevancyIndex": 4,
 	"messageTs": 1510142738000
-}
-```
-    * Example of a Twitter news inside a newsEntity object:
-    * ```js
+}```
+    * Example of a Twitter news inside a newsEntity object: ```js
 {
 	"id": 1581,
 	"refId": 341320,
@@ -24,8 +21,7 @@
 	"source": 2,
 	"relevancyIndex": 5,
 	"messageTs": 1509959403000
-}
-```
+}```
 
 https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byClimate
 https://engine.scicrop.com/scicrop-engine-web/api/v1/news/byCropType/{cropTypeId}
