@@ -14,15 +14,7 @@
 			"userEntityId": YOURID,
 			"email": "YOURAPIREGISTEREDEMAIL",
 			"seedB64": null,
-			"publicKey": null,
-			"hash": null,
-			"rhash": null,
-			"timeC": null,
-			"timeU": null,
-			"api_id": null,
-			"terms": null,
-			"status": -1,
-			"lang": null
+			"publicKey": null
 		},
 		"jSessionId": "YOURTOKENSESSIONID",
 		"referrer": null,
@@ -51,20 +43,8 @@
 
 ```js
 {
-	"authEntity": {
-		"totp": null,
-		"userEntity": null,
-		"jSessionId": null,
-		"referrer": null,
-		"user_agent": null,
-		"client_ip": null,
-		"jwtToken": null
-	},
+	"authEntity": {},
 	"payloadEntity": {
-		"processEntities": null,
-		"carEntities": null,
-		"phenologyLst": null,
-		"sciCropWeatherForecastEntityLst": null,
 		"restLst": [
 			{
 				"restName": "/userauth/token",
@@ -75,35 +55,24 @@
 		],
 		"userAuthLst": [
 			{
-				"serviceName": null,
-				"userEntityId": 204977,
-				"email": "info@scicrop.com",
+				"userEntityId": USERUSERENTITYID,
+				"email": "YOURAPIREGISTEREDEMAIL",
 				"seedB64": null,
 				"publicKey": null,
-				"hash": null,
-				"rhash": null,
-				"timeC": 1484606050055,
-				"timeU": null,
-				"api_id": null,
-				"tipo": -1,
-				"terms": null,
-				"status": -1,
-				"lang": null
+				"timeC": 1484050055606,
 			}
 		],
 		"personEntityLst": [
 			{
-				"name": "Scicrop Informação e Tecnologia SA",
-				"phone": "11973108910",
-				"identificationPartyNumber": "23587791000101",
-				"partyType": 2,
+				"name": "YOURFULLNAME",
+				"phone": "555-555-555",
 				"locationEntity": {
 					"address": {
 						"countryName": "BRASIL",
 						"provinceName": "SÃO PAULO",
 						"name": "São Paulo",
-						"address": "Rua Raduan Dabus, 274",
-						"zipCode": "05326020",
+						"address": "----",
+						"zipCode": "----",
 					},
 				},
 				"saasPlanEntity": {
@@ -112,13 +81,13 @@
 					"groupId": 3,
 
 				},
-				"id": 211,
+				"id": YOURPERSONID,
 			}
 		]
 	},
 	"actionEntityLst": [],
 	"responseEntity": {
-		"epochTime": 1515767601855,
+		"epochTime": 1515018557676,
 		"returnId": 0,
 		"returnMsg": "Success."
 	}
