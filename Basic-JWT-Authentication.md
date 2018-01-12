@@ -1,5 +1,5 @@
 1. Make a POST request to https://engine.scicrop.com/scicrop-engine-web/api/v1/userauth/token
-    * This request must contain an `Authorization header`, and its value must be `Basic <base64 user:password>`
+    * This request must contain an `Authorization header`, and its value must be `Basic <base64 encoded user:password>`
     * This request must contain an application/json raw body with the following SciCropEntity object: `{"authEntity":{"userEntity":{"email":"YOURAPIREGISTEREDEMAIL"}}}`
 
 2. The result will be a SciCropEntity object like this: 
@@ -37,3 +37,5 @@
 	}
 }
 ```
+
+3. After get a 200 http status, check the if `responseEntity.returnId` is equal zero, it will confirm a valid response.
