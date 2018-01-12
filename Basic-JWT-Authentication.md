@@ -40,6 +40,8 @@
 }
 ```
 
-3. After get a 200 http status, check the if `responseEntity.returnId` is equal zero, it will confirm a valid response. Then get the content of `authEntity.jwtToken`, it will be necessary for your next API calls.
+3. After get a **200 HTTP** status, check the if `responseEntity.returnId` is equal zero, it will confirm a valid response. Then get the content of `authEntity.jwtToken`, it will be necessary for your next API calls.
 
 ## API calls with JWT token:
+
+1. 
