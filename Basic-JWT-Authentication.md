@@ -93,3 +93,5 @@
 	}
 }
 ``` 
+
+3. In the above result, give special attention to `payloadEntity.restLst` where you can see the RESTs you have access.
