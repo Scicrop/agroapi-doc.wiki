@@ -9,8 +9,8 @@
 		"totp": null,
 		"userEntity": {
 			"serviceName": null,
-			"userEntityId": 204977,
-			"email": "info@scicrop.com",
+			"userEntityId": YOURID,
+			"email": "YOURAPIREGISTEREDEMAIL",
 			"seedB64": null,
 			"publicKey": null,
 			"hash": null,
@@ -23,11 +23,11 @@
 			"status": -1,
 			"lang": null
 		},
-		"jSessionId": "4vUBqQA4kI30gfR1fult2rPe5P3a7V31YrC58vRW",
+		"jSessionId": "YOURTOKENSESSIONID",
 		"referrer": null,
 		"user_agent": null,
 		"client_ip": null,
-		"jwtToken": "eyJraWQiOiI0dlVCcVFBNGtJMzBnZlIxZnVsdDJyUGU1UDNhN1YzMVlyQzU4dlJXIiwidHlwIjoiSldUIiwiYWxnIjoiSFMyNTYifQ.eyJpc3MiOiJodHRwczovL2VuZ2luZS5zY2ljcm9wLmNvbSJ9.XfMMvqHmqKRB0zER8bVBc9lnhh9uDzCs9fI6Ihz8a0Y"
+		"jwtToken": "eyJraWQiOiMzBnZlIxZnVsdDJyUGU1UDNhN1YzI0dlVCcVFBNGtJMVlyQzU4dlJXIiwidHlwIjoiSldUIiwiYWxnIjoifQ.eyJpc3MiOiJodHRwczovL2VMvqHmqKRB0zuZ2luZS5zY2ljcm9wLmNvbSJ9.XfMER8bVBc9lnhh9uDzCs9fiSFMyNTYI6Ihz8a0Y"
 	},
 	"payloadEntity": null,
 	"actionEntityLst": null,
