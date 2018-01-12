@@ -3,7 +3,7 @@
     * This request must contain an application/json raw body with the following SciCropEntity object: `{"authEntity":{"userEntity":{"email":"YOURAPIREGISTEREDEMAIL"}}}`
 
 2. The result will be a SciCropEntity object like this: 
-```json
+```js
 {
 	"authEntity": {
 		"totp": null,
