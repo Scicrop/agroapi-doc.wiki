@@ -39,7 +39,7 @@
 1. In order to test if your authorization token is working, make a GET request to this url https://engine.scicrop.com//scicrop-engine-web/api/v1/status/token
     * Add to your request an `Authorization method` with value `Bearer YOURJWTTOKEN`
 
-2. The result, in case of a 200 HTTP status and a `responseEntity.returnId` equals zero, will be a SciCropEntity object like that:
+2. The result, in case of a **200 HTTP** status and a `responseEntity.returnId` equals zero, will be a SciCropEntity object like that:
 
 ```js
 {
