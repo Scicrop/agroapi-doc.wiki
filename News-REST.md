@@ -43,3 +43,85 @@
 ### How to get cropTypeIds:
 
 1. To get access to cropTypeIds make a **GET** call in https://engine.scicrop.com/scicrop-engine-web/api/v1/crop/getAll
+
+2. In case of a 200 HTTP status and a `responseEntity.returnId` equals zero the result will be like this:
+
+```js
+{
+	"authEntity": {},
+	"payloadEntity": {
+		"cropEntityLst": [
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "ALGODÃO",
+				"cropTypeSciName": "Gossypium hirsutum L. var. marie galante (Watt) Hutch",
+				"cropTypeId": 5
+			},
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "CAFÉ",
+				"cropTypeSciName": "Coffea arabica L.",
+				"cropTypeId": 2
+			},
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "CANA",
+				"cropTypeSciName": "Saccharum officinarum L.",
+				"cropTypeId": 6
+			},
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "HF",
+				"cropTypeSciName": null,
+				"cropTypeId": 7
+			},
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "MILHO",
+				"cropTypeSciName": "Zea mays L.",
+				"cropTypeId": 1
+			},
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "SOJA",
+				"cropTypeSciName": "Glycine max (L.) Merr.",
+				"cropTypeId": 4
+			{
+				"cropDescription": null,
+				"cropStart": null,
+				"cropPlanting": null,
+				"cropHarvest": null,
+				"cropTypeName": "TRIGO",
+				"cropTypeSciName": "Triticum aestivum L.",
+				"cropTypeId": 3
+			}
+		]
+
+	},
+	"actionEntityLst": [],
+	"responseEntity": {
+		"id": -1,
+		"epochTime": 1515773965148,
+		"returnId": 0,
+		"returnMsg": "Success."
+	}
+}
+``` 
