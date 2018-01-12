@@ -44,4 +44,5 @@
 
 ## API calls with JWT token:
 
-1. 
+1. In order to test if your authorization token is working, make a GET request to this url https://engine.scicrop.com//scicrop-engine-web/api/v1/status/token
+    * Add to your request an `Authorization method` with value `Bearer YOURJWTTOKEN`
