@@ -17,7 +17,8 @@
 		"text": "Mecanização no plantio de mudas – A inovação do sistema",
 		"source": 1,
 		"relevancyIndex": 4,
-		"messageTs": 1510142738000
+		"messageTs": 1510142738000,
+                "sourceTitle": "Revista Campo e Negócios"
 	},
 	{
 		"id": 1581,
@@ -26,7 +27,8 @@
 		"text": "Combater praga de frutíferas com baixo custo - Agronegócio https://t.co/J8FkAYZGnh",
 		"source": 2,
 		"relevancyIndex": 5,
-		"messageTs": 1509959403000
+		"messageTs": 1509959403000,
+                "sourceTitle": "agrosoft"
 	}
 ]
 ```
