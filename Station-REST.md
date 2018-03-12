@@ -1,10 +1,4 @@
 
-List access to Stations | station/myAccess | GET | X | X
+Rest Description | Path | Method | JWT | HTTP Basic Auth
 --- | --- | --- | --- | ---
 List access to Stations | station/myAccess | GET | X | X
-
-
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
