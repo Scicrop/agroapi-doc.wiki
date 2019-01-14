@@ -1,3 +1,4 @@
+Api root address: https://engine.scicrop.com/scicrop-engine-web/api/v1
 
 Rest Description | Path | Method | JWT | HTTP Basic Auth
 --- | --- | --- | --- | ---
