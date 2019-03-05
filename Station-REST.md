@@ -14,7 +14,7 @@ Station Hourly Data (Post data example: `{"payloadEntity":{"stationLst":[{"stati
 ### Result examples:
 **station/data/hour**
 - atPression: (inches/hg)
-- date: (Epoch UTC)
+- date: (epoch UTC)
 - prec: (inches)
 - humidity: (percentage)
 - windDir: (degrees)
