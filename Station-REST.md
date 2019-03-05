@@ -13,3 +13,16 @@ Station Hourly Data (Post data example: `{"payloadEntity":{"stationLst":[{"stati
 
 ### Result examples:
 **station/data/hour**
+- atPression: (inches/hg)
+- date: (Epoch UTC)
+- prec: (inches)
+- humidity: (percentage)
+- windDir: (degrees)
+- max_temperature: (fahrenheit)
+- min_temperature: (fahrenheit)
+- avg_temperature: (fahrenheit)
+- windSpeed: (miles/h)
+- windGust: (miles/h)
+- radiation: (W/m²)
+- uvIdx: (integer, UV index)
+- readings: (total number of readings from station in the search range)
